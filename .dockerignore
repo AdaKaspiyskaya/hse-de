@@ -1,0 +1,9 @@
+.env
+.git
+.venv
+__pycache__
+data
+logs
+notebooks
+hw_1.md
+
