@@ -108,7 +108,7 @@ ETL выполняется в Jupyter Notebook. Jupyter и PostgreSQL запус
 ### 1. Скачать репозиторий
 
 ```powershell
-git clone https://github.com/YOUR_LOGIN/YOUR_REPOSITORY.git hw-1
+git clone https://github.com/AdaKaspiyskaya/hse-de.git hw-1
 cd hw-1
 ```
 
